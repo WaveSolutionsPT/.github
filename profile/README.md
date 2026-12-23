@@ -15,12 +15,12 @@ Desenvolvemos software à medida para equipas comerciais, de produção e de log
 
 | Cliente | Categoria | Repositório | Para que serve | Arquivado |
 | --- | --- | --- | --- | :---: |
-| Soazilope | Gestão comercial | [`Soazilope-CustomersPortal`][soazilope] | Permite aos vendedores pesquisar, criar e atualizar fichas de clientes no PHC e definir a ordem das visitas em cada rota. | |
 | Arnoia | Faturação | [`Arnoia-Webservice`][arnoia] | Disponibiliza uma API para consultar as faturas de um cliente entre duas datas e obter cada documento em PDF. | |
 | JF Metal | Orçamentação | [`JFMetal-BudgetImporter`][jfmetal] | Lê orçamentos em Excel e grava as linhas, os preços, os custos e as margens no SQL Server. | |
 | Raiz Da Terra | Produção | [`RaizDaTerra-ProductionControl`][producao] | Regista o tempo dedicado a cada tarefa na produção de plantas e permite analisar os resultados por setor e período. | |
-| SRL | Expedição | [`SRL-Touch-Expedition`][srl] | Permite aos operadores preparar encomendas do PHC nos terminais de armazém, registar caixas e imprimir etiquetas. | |
 | Raiz Da Terra | Expedição | [`RaizDaTerra-ShippingControl`][expedicao] | Repositório para o controlo de expedição da Raiz da Terra. Ainda não contém código. | |
+| Soazilope | Gestão comercial | [`Soazilope-CustomersPortal`][soazilope] | Permite aos vendedores pesquisar, criar e atualizar fichas de clientes no PHC e definir a ordem das visitas em cada rota. | |
+| SRL | Expedição | [`SRL-Touch-Expedition`][srl] | Permite aos operadores preparar encomendas do PHC nos terminais de armazém, registar caixas e imprimir etiquetas. | |
 | Metaloviana | Orçamentação | [`Metaloviana-PDFImporter`][metaloviana] | Converte os PDF de valorização da Cortizo em ficheiros CSV com os perfis, os acessórios e os totais de cada documento. | ✅ |
 | Rovo | eCommerce | [`Rovo-Connected`][rovo] | Importa automaticamente as encomendas aprovadas na Rovo para o Wave Link e evita registos duplicados. | ✅ |
 
@@ -30,13 +30,13 @@ Os oito repositórios de projetos são privados. O repositório público [`.gith
 
 | Cliente | Repositório | Tecnologias |
 | --- | --- | --- |
-| Soazilope | [`Soazilope-CustomersPortal`][soazilope] | C#, .NET Framework 4.6.1, ASP.NET MVC 5, Razor, Bootstrap, jQuery e SQL Server. |
 | Arnoia | [`Arnoia-Webservice`][arnoia] | C#, .NET Framework 4.6.1, ASP.NET Web API 2, IIS e SQL Server. |
-| Rovo | [`Rovo-Connected`][rovo] | C# e .NET Framework 4.8, com um serviço Windows para importar encomendas e uma aplicação WPF para configurar e acompanhar o serviço. |
-| RaizDaTerra | [`RaizDaTerra-ProductionControl`][producao] | Angular 15 e TypeScript na interface web. C#, ASP.NET Core 6, Entity Framework Core e SQL Server no servidor. |
-| SRL | [`SRL-Touch-Expedition`][srl] | Angular 16 e TypeScript nos terminais web, Kotlin e Jetpack Compose na aplicação Android. A API utiliza C#, ASP.NET Core 7 e SQL Server. |
 | JFMetal | [`JFMetal-BudgetImporter`][jfmetal] | C#, .NET Framework 4.8, WPF, NPOI para ler ficheiros Excel e SQL Server. |
+| RaizDaTerra | [`RaizDaTerra-ProductionControl`][producao] | Angular 15 e TypeScript na interface web. C#, ASP.NET Core 6, Entity Framework Core e SQL Server no servidor. |
+| Soazilope | [`Soazilope-CustomersPortal`][soazilope] | C#, .NET Framework 4.6.1, ASP.NET MVC 5, Razor, Bootstrap, jQuery e SQL Server. |
+| SRL | [`SRL-Touch-Expedition`][srl] | Angular 16 e TypeScript nos terminais web, Kotlin e Jetpack Compose na aplicação Android. A API utiliza C#, ASP.NET Core 7 e SQL Server. |
 | Metaloviana | [`Metaloviana-PDFImporter`][metaloviana] | C#, .NET Framework 4.8, WPF e Aspose.PDF para extrair tabelas de documentos PDF. |
+| Rovo | [`Rovo-Connected`][rovo] | C# e .NET Framework 4.8, com um serviço Windows para importar encomendas e uma aplicação WPF para configurar e acompanhar o serviço. |
 
 [soazilope]: https://github.com/WaveSolutionsPT/Soazilope-CustomersPortal
 [arnoia]: https://github.com/WaveSolutionsPT/Arnoia-Webservice
