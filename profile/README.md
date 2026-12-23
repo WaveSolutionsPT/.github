@@ -31,8 +31,8 @@ Os oito repositórios de projetos são privados. O repositório público [`.gith
 | Cliente | Repositório | Tecnologias |
 | --- | --- | --- |
 | Arnoia | [`Arnoia-Webservice`][arnoia] | C#, .NET Framework 4.6.1, ASP.NET Web API 2, IIS e SQL Server. |
-| JFMetal | [`JFMetal-BudgetImporter`][jfmetal] | C#, .NET Framework 4.8, WPF, NPOI para ler ficheiros Excel e SQL Server. |
-| RaizDaTerra | [`RaizDaTerra-ProductionControl`][producao] | Angular 15 e TypeScript na interface web. C#, ASP.NET Core 6, Entity Framework Core e SQL Server no servidor. |
+| JF Metal | [`JFMetal-BudgetImporter`][jfmetal] | C#, .NET Framework 4.8, WPF, NPOI para ler ficheiros Excel e SQL Server. |
+| Raiz Da Terra | [`RaizDaTerra-ProductionControl`][producao] | Angular 15 e TypeScript na interface web. C#, ASP.NET Core 6, Entity Framework Core e SQL Server no servidor. |
 | Soazilope | [`Soazilope-CustomersPortal`][soazilope] | C#, .NET Framework 4.6.1, ASP.NET MVC 5, Razor, Bootstrap, jQuery e SQL Server. |
 | SRL | [`SRL-Touch-Expedition`][srl] | Angular 16 e TypeScript nos terminais web, Kotlin e Jetpack Compose na aplicação Android. A API utiliza C#, ASP.NET Core 7 e SQL Server. |
 | Metaloviana | [`Metaloviana-PDFImporter`][metaloviana] | C#, .NET Framework 4.8, WPF e Aspose.PDF para extrair tabelas de documentos PDF. |
